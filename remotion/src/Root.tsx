@@ -300,6 +300,15 @@ const fWowRdv: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
 };
 
+// 29 Nov — WoW Forever shot-first, for 4 Dec (adventure 147 s: quest window « Bring Back the Bang » + NPCs / overview 185 s: characters lying by a campfire)
+const fWowQuete: MemeFrameProps = {
+  setupLines: ["22h sur WoW Forever :", "« allez, juste UNE quête", "et au lit »"],
+  setupShot: { src: "wowf_adventure.mp4", from: 148.3, rate: 0.8 },
+  punchAt: 100, punchShot: { src: "wowf_overview.mp4", from: 186.3, rate: 0.8 },
+  punchLines: ["4h du mat :", "mon perso dort.", "Moi non."], punchColor: "#B98CFF",
+  music: "comedy_mischief_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
+};
+
 // 27 Nov — GTA 6 shot-first, for 2 Dec (Trailer 2: 66.3 s two people face to face in a parking lot / 49.8 s prison watchtower + barbed wire)
 const fGtaPlan: MemeFrameProps = {
   setupLines: ["Mon pote sur GTA 6 :", "« t'inquiète, mon plan", "est parfait »"],
@@ -368,6 +377,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowRdv" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowRdv} />
       <Composition id="TierWowPhrases" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={donjonPhrases} />
       <Composition id="FrameGtaPlan" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPlan} />
+      <Composition id="FrameWowQuete" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowQuete} />
     </>
   );
 };
