@@ -5,6 +5,7 @@ import { MemeLastQuest, MemeWarzoneDrop } from "./gd/Memes";
 import { GuideList, GuideListProps } from "./gd/GuideList";
 import { TwoWaits, TwoWaitsProps } from "./gd/TwoWaits";
 import { LocationPin } from "./gd/LocationPin";
+import { FrameList, FrameListProps } from "./gd/FrameList";
 import { MemeFrame, MemeFrameProps } from "./gd/MemeFrame";
 import { MemeTwoBeat, MemeTwoBeatProps } from "./gd/MemeTwoBeat";
 import { TimeLadder, TimeLadderProps } from "./gd/TimeLadder";
@@ -335,6 +336,23 @@ const donjonPhrases: TierListProps = {
   music: "comedy_mischief_loop.mp3",
 };
 
+
+// 30 Nov — GTA 6 shot-first list (FrameList) for 5 Dec. Shots: launch 6.3 s hands polishing a car · t1 20.75 s flamingos flying over the swamp ·
+// t1 23.3 s speedboat by the port · t1 65.75 s dirt-bike wheelies in the street · launch 11.7 s man on the phone in a parking lot
+const lGtaMission: FrameListProps = {
+  title: ["Moi, censé faire la", "1re mission de GTA 6 :"],
+  steps: [
+    { time: "14h00", text: ["je lustre ma bagnole"], shot: { src: "gta6_launch.mp4", from: 6.3, rate: 0.7 } },
+    { time: "14h40", text: ["je regarde", "les flamants roses"], shot: { src: "gta6_t1.mp4", from: 20.75, rate: 0.6 } },
+    { time: "15h30", text: ["petit tour en bateau"], shot: { src: "gta6_t1.mp4", from: 23.3, rate: 0.8 } },
+    { time: "16h20", text: ["roues arrière", "avec les potes"], shot: { src: "gta6_t1.mp4", from: 65.75, rate: 0.5 } },
+    { time: "17h00", text: ["Le gars de la mission :", "« T'ES OÙ ?! »"], shot: { src: "gta6_launch.mp4", from: 11.7, rate: 0.58 } },
+  ],
+  at: [0, 45, 90, 135, 180],
+  punchColor: "#FFC400",
+  music: "urban_funky_energy_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -378,6 +396,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TierWowPhrases" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={donjonPhrases} />
       <Composition id="FrameGtaPlan" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPlan} />
       <Composition id="FrameWowQuete" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowQuete} />
+      <Composition id="FrameListGtaMission" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lGtaMission} />
     </>
   );
 };
