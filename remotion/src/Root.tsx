@@ -353,6 +353,16 @@ const lGtaMission: FrameListProps = {
   music: "urban_funky_energy_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
 };
 
+// 1 Dec — GTA 6 shot-first, for 6 Dec (Sunday). Trailer 2: 129.6 s POV from the couch, TV on + beer bottle /
+// 134.5 s guy sprawled asleep on the sofa, woman in orange vest walks in and dives on him
+const fGtaCanape: MemeFrameProps = {
+  setupLines: ["Dimanche sur GTA 6 :", "« je regarde la télé", "5 min et je sors »"],
+  setupShot: { src: "gta6_t2.mp4", from: 129.6 },
+  punchAt: 100, punchShot: { src: "gta6_t2.mp4", from: 134.5 },
+  punchLines: ["3h plus tard :", "toujours affalé", "sur le canapé"], punchColor: "#FFC400",
+  music: "comedy_lurking_sloth.mp3", punchMusic: "comedy_silly_boy.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -397,6 +407,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaPlan" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPlan} />
       <Composition id="FrameWowQuete" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowQuete} />
       <Composition id="FrameListGtaMission" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lGtaMission} />
+      <Composition id="FrameGtaCanape" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaCanape} />
     </>
   );
 };
