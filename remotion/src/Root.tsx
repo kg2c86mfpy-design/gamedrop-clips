@@ -363,6 +363,16 @@ const fGtaCanape: MemeFrameProps = {
   music: "comedy_lurking_sloth.mp3", punchMusic: "comedy_silly_boy.mp3", endSfx: "bruh",
 };
 
+
+// 2 Dec — WoW Forever shot-first, for 7 Dec (adventure trailer 301.8 s raid group around big armored boss / 315 s character standing idle in town)
+const fWowAfk: MemeFrameProps = {
+  setupLines: ["Tout le raid se bat", "40 min contre le boss…"],
+  setupShot: { src: "wowf_adventure.mp4", from: 301.8, rate: 0.75 },
+  punchAt: 100, punchShot: { src: "wowf_adventure.mp4", from: 315.0, rate: 0.8 },
+  punchLines: ["Le loot ? Pour le mec", "AFK tout le combat."], punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -408,6 +418,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowQuete" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowQuete} />
       <Composition id="FrameListGtaMission" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lGtaMission} />
       <Composition id="FrameGtaCanape" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaCanape} />
+      <Composition id="FrameWowAfk" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowAfk} />
     </>
   );
 };
