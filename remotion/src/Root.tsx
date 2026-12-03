@@ -373,6 +373,14 @@ const fWowAfk: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
 };
 
+const fWowOurson: MemeFrameProps = {
+  setupLines: ["La quête :", "« va chasser un petit", "ourson dans la montagne »"],
+  setupShot: { src: "wowf_adventure.mp4", from: 15.3, rate: 0.8 },
+  punchAt: 100, punchShot: { src: "wowf_overview.mp4", from: 201.05, rate: 0.6 },
+  punchLines: ["Le « petit ourson » :"], punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -419,6 +427,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListGtaMission" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lGtaMission} />
       <Composition id="FrameGtaCanape" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaCanape} />
       <Composition id="FrameWowAfk" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowAfk} />
+      <Composition id="FrameWowOurson" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowOurson} />
     </>
   );
 };
