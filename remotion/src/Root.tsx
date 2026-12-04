@@ -381,6 +381,17 @@ const fWowOurson: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
 };
 
+// 4 Dec — GTA 6 shot-first, for 9 Dec. Trailer 1: 60.5 s POV hands on the wheel → guy driving calmly /
+// Trailer 2: 117.95–118.8 s car ploughs into a pile of burning police cars, seen through the windshield
+// (pre-cut public/gta6_t2_fire.mp4: 0.5x slow-mo + last frame held 1.4 s, since the source shot is only 0.85 s)
+const fGtaVolant: MemeFrameProps = {
+  setupLines: ["Mon pote sur GTA 6 :", "« passe-moi le volant,", "je conduis comme un pro »"],
+  setupShot: { src: "gta6_t1.mp4", from: 60.5, rate: 0.58 },
+  punchAt: 100, punchShot: { src: "gta6_t2_fire.mp4", from: 0 },
+  punchLines: ["2 min plus tard :", "carambolage en feu", "avec les flics"], punchColor: "#FF6B3D",
+  music: "comedy_mischief_loop.mp3", punchMusic: "action_city_run.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -428,6 +439,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaCanape" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaCanape} />
       <Composition id="FrameWowAfk" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowAfk} />
       <Composition id="FrameWowOurson" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowOurson} />
+      <Composition id="FrameGtaVolant" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaVolant} />
     </>
   );
 };
