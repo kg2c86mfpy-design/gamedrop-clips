@@ -392,6 +392,23 @@ const fGtaVolant: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "action_city_run.mp3", endSfx: "bruh",
 };
 
+// 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
+const wowMorts: TierListProps = {
+  title: ["Pire façon de mourir", "sur WoW Forever"],
+  subtitle: "Tier list GameDrop #4",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["Tomber du zeppelin"] },
+    { label: "A", color: "#F48C06", items: ["Le mob élite niveau ??"] },
+    { label: "B", color: "#F0C828", items: ["Les gardes de la ville"] },
+    { label: "C", color: "#50AA5A", items: ["Noyé, j'ai oublié la jauge"] },
+  ],
+  cta: "Et toi, t'es mort comment ?",
+  source: "Source : mon perso, 300 morts",
+  bg: "wowf_overview.mp4", bgFrom: 197, bgRate: 0.4,
+  reveal: [26, 54, 82, 125],
+  music: "comedy_mischief_loop.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -440,6 +457,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowAfk" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowAfk} />
       <Composition id="FrameWowOurson" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowOurson} />
       <Composition id="FrameGtaVolant" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaVolant} />
+      <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
 };
