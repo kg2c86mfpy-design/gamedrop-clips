@@ -409,6 +409,24 @@ const wowMorts: TierListProps = {
   music: "comedy_mischief_loop.mp3",
 };
 
+
+// 6 Dec — WoW Forever shot-first list (FrameList) for 11 Dec. Shots: adventure 26.6 s tauren running across a field at sunset ·
+// adventure 38.0 s bats flying over the sunset · overview 13.0 s group of ogres with maces · adventure 48.3 s three characters around a campfire ·
+// overview 21.5 s caster fighting a giant stone golem
+const lWowLevel: FrameListProps = {
+  title: ["Moi, censé leveler", "ce soir sur WoW Forever :"],
+  steps: [
+    { time: "20h00", text: ["balade au", "coucher du soleil"], shot: { src: "wowf_adventure.mp4", from: 26.6, rate: 0.8 } },
+    { time: "20h45", text: ["je regarde", "les chauves-souris passer"], shot: { src: "wowf_adventure.mp4", from: 38.0, rate: 0.7 } },
+    { time: "21h30", text: ["je papote", "avec des ogres"], shot: { src: "wowf_overview.mp4", from: 13.0, rate: 0.7 } },
+    { time: "22h15", text: ["pause au feu de camp"], shot: { src: "wowf_adventure.mp4", from: 48.3, rate: 0.7 } },
+    { time: "23h30", text: ["Mon pote, lui :", "déjà sur un boss"], shot: { src: "wowf_overview.mp4", from: 21.5, rate: 0.5 } },
+  ],
+  at: [0, 45, 90, 135, 180],
+  punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "epic_boss_battle.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -457,6 +475,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowAfk" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowAfk} />
       <Composition id="FrameWowOurson" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowOurson} />
       <Composition id="FrameGtaVolant" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaVolant} />
+      <Composition id="FrameListWowLevel" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowLevel} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
