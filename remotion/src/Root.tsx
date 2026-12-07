@@ -392,6 +392,15 @@ const fGtaVolant: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "action_city_run.mp3", endSfx: "bruh",
 };
 
+// 7 Dec — GTA 6 shot-first meme for 12 Dec. t2 140.05 s couple on a jet ski in the sun / pre-cut gta6_t2_heli.mp4 (t2 147.3–148.2 boat chased by police helicopter, 0.5x + 1 s hold, on footage)
+const fGtaJetski: MemeFrameProps = {
+  setupLines: ["Moi sur GTA 6 :", "« ce soir, balade", "en jet-ski tranquille »"],
+  setupShot: { src: "gta6_t2.mp4", from: 140.05, rate: 0.53 },
+  punchAt: 100, punchShot: { src: "gta6_t2_heli.mp4", from: 0 },
+  punchLines: ["10 min plus tard :", "l'hélico de la police", "aux fesses"], punchColor: "#FF6B3D",
+  music: "urban_funky_energy_loop.mp3", punchMusic: "action_city_run.mp3", endSfx: "bruh",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -476,6 +485,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowOurson" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowOurson} />
       <Composition id="FrameGtaVolant" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaVolant} />
       <Composition id="FrameListWowLevel" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowLevel} />
+      <Composition id="FrameGtaJetski" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaJetski} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
