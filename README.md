@@ -25,3 +25,6 @@ Useful shots (overview): 185–188 players lying by a campfire (resting) · 6–
 
 ## 4 Dec
 `trailers/gta6_t2_fire.mp4` = pre-cut of Trailer 2 117.95–118.8 s (car ploughing into burning police cars through the windshield), 0.5x slow-mo + last frame held 1.4 s (3.17 s total) — copy to remotion/public/. Used in FrameGtaVolant (with t1 60.5 s driver POV → driver profile, continuous to 62.5 s).
+
+## 7 Dec
+`trailers/gta6_t2_heli.mp4` = pre-cut of Trailer 2 147.3–148.2 s (wooden speedboat chased by a police helicopter that throws sparks), 0.5x + last frame held 1 s (2.8 s) — copy to remotion/public/. Used in FrameGtaJetski (setup t2 140.05 s couple on a green jet ski, cut 140.03–141.83). Other t2 cuts: 138.13 / 139.1 / 140.03 / 141.83 / 143.73 (biker + low seaplane 141.83–143.73).
