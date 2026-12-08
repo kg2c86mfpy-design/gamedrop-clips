@@ -28,3 +28,6 @@ Useful shots (overview): 185–188 players lying by a campfire (resting) · 6–
 
 ## 7 Dec
 `trailers/gta6_t2_heli.mp4` = pre-cut of Trailer 2 147.3–148.2 s (wooden speedboat chased by a police helicopter that throws sparks), 0.5x + last frame held 1 s (2.8 s) — copy to remotion/public/. Used in FrameGtaJetski (setup t2 140.05 s couple on a green jet ski, cut 140.03–141.83). Other t2 cuts: 138.13 / 139.1 / 140.03 / 141.83 / 143.73 (biker + low seaplane 141.83–143.73).
+
+## 8 Dec
+WoW adventure extra shots: 130.30–131.97 two undead side by side in a town square (used 0.5x as setup in FrameWowACote) · 227.3–233.2 parchment world map, red dotted route drawn across both continents (punch in FrameWowACote, from 230.3) · 61–62 dead purple mob with golden loot beam (unused).
