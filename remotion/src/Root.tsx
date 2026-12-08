@@ -401,6 +401,16 @@ const fGtaJetski: MemeFrameProps = {
   music: "urban_funky_energy_loop.mp3", punchMusic: "action_city_run.mp3", endSfx: "bruh",
 };
 
+// 8 Dec — WoW shot-first meme for 13 Dec. adventure 130.33 s two undead side by side in town (shot 130.3–131.97, 0.5x) /
+// adventure 230.3 s parchment world map with the red dotted route drawn across both continents (shot to 233.2)
+const fWowACote: MemeFrameProps = {
+  setupLines: ["Mon pote sur WoW Forever :", "« la quête ? t'inquiète,", "c'est juste à côté »"],
+  setupShot: { src: "wowf_adventure.mp4", from: 130.33, rate: 0.5 },
+  punchAt: 98, punchShot: { src: "wowf_adventure.mp4", from: 230.3 },
+  punchLines: ["Le « juste à côté » :", "l'autre bout du monde"], punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3", endSfx: "bruh",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -486,6 +496,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaVolant" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaVolant} />
       <Composition id="FrameListWowLevel" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowLevel} />
       <Composition id="FrameGtaJetski" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaJetski} />
+      <Composition id="FrameWowACote" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowACote} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
