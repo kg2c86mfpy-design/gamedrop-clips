@@ -31,3 +31,6 @@ Useful shots (overview): 185–188 players lying by a campfire (resting) · 6–
 
 ## 8 Dec
 WoW adventure extra shots: 130.30–131.97 two undead side by side in a town square (used 0.5x as setup in FrameWowACote) · 227.3–233.2 parchment world map, red dotted route drawn across both continents (punch in FrameWowACote, from 230.3) · 61–62 dead purple mob with golden loot beam (unused).
+
+## 9 Dec
+WoW overview extra shots: 203.28–204.95 one armored character vs ONE small blue raptor in a jungle (setup in FrameWowPull, 0.5x) · 118.05–121 group of ogres walking out of their camp toward the camera (punch in FrameWowPull, 0.8x) · 115–117.9 orc camp with banners (wide, before the ogres).
