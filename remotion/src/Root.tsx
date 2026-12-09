@@ -411,6 +411,16 @@ const fWowACote: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3", endSfx: "bruh",
 };
 
+// 9 Dec — WoW shot-first meme for 14 Dec. overview 203.28 s one armored character vs ONE small raptor in a jungle (0.5x) /
+// overview 118.05 s a whole group of ogres walking out of their camp toward the camera (0.8x, cut before 121 s)
+const fWowPull: MemeFrameProps = {
+  setupLines: ["Moi sur WoW Forever :", "« je pull juste UN mob,", "tranquille »"],
+  setupShot: { src: "wowf_overview.mp4", from: 203.28, rate: 0.5 },
+  punchAt: 95, punchShot: { src: "wowf_overview.mp4", from: 118.05, rate: 0.8 },
+  punchLines: ["2 secondes plus tard :", "tout le camp d'ogres"], punchColor: "#F0C828",
+  music: "comedy_busybody.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -497,6 +507,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListWowLevel" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowLevel} />
       <Composition id="FrameGtaJetski" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaJetski} />
       <Composition id="FrameWowACote" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowACote} />
+      <Composition id="FrameWowPull" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowPull} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
