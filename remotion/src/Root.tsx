@@ -421,6 +421,17 @@ const fWowPull: MemeFrameProps = {
   music: "comedy_busybody.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
 };
 
+// 10 Dec — GTA 6 shot-first meme for 15 Dec. Pre-cut public/gta6_launch_chase.mp4 = launch trailer 46.88–47.94 s
+// (green supercar speeds by, white Vice City police car drifts after it, 3 angles) at 0.5x + last frame held 1.4 s /
+// pre-cut public/gta6_t2_dance.mp4 = Trailer 2 150.85–152.5 s (guy in teal T-shirt + cap doing a happy dance in a garage) at 0.65x + 0.5 s hold
+const fGtaSeme: MemeFrameProps = {
+  setupLines: ["Moi sur GTA 6 :", "20 min de course-poursuite", "avec les flics…"],
+  setupShot: { src: "gta6_launch_chase.mp4", from: 0 },
+  punchAt: 100, punchShot: { src: "gta6_t2_dance.mp4", from: 0 },
+  punchLines: ["Moi quand je les", "sème enfin :"], punchColor: "#FF4FA3",
+  music: "action_city_run.mp3", punchMusic: "urban_funky_energy_loop.mp3",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -508,6 +519,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaJetski" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaJetski} />
       <Composition id="FrameWowACote" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowACote} />
       <Composition id="FrameWowPull" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowPull} />
+      <Composition id="FrameGtaSeme" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaSeme} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
     </>
   );
