@@ -34,3 +34,6 @@ WoW adventure extra shots: 130.30–131.97 two undead side by side in a town squ
 
 ## 9 Dec
 WoW overview extra shots: 203.28–204.95 one armored character vs ONE small blue raptor in a jungle (setup in FrameWowPull, 0.5x) · 118.05–121 group of ogres walking out of their camp toward the camera (punch in FrameWowPull, 0.8x) · 115–117.9 orc camp with banners (wide, before the ogres).
+
+## 10 Dec
+`trailers/gta6_launch_chase.mp4` = pre-cut of Launch trailer 46.88–47.94 s (green supercar speeds past, white Vice City police car drifts after it, 3 quick angles), 0.5x + last frame held 1.4 s (3.57 s) · `trailers/gta6_t2_dance.mp4` = pre-cut of Trailer 2 150.85–152.5 s (guy in teal T-shirt + yellow cap doing a happy dance in a garage, sparks behind), 0.65x + 0.5 s hold (3.1 s). Copy to remotion/public/. Used in FrameGtaSeme. Other unused t2 shots: 148.3–149.25 dirt bike wheelie on a highway at dusk · 149.5–150.8 woman driving a convertible, passenger leaning out.
