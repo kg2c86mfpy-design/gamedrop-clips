@@ -450,6 +450,24 @@ const wowMorts: TierListProps = {
 };
 
 
+// 13 Dec — GTA 6 tier list for 16 Dec. bg = GTA VI launch trailer 46.8 s (green supercar chased by Vice City police car), blurred.
+const gtaEtoiles: TierListProps = {
+  title: ["Pire raison d'avoir", "5 étoiles sur GTA 6"],
+  subtitle: "Tier list GameDrop #5",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["Écraser un flamant rose"] },
+    { label: "A", color: "#F48C06", items: ["Créneau dans un flic"] },
+    { label: "B", color: "#F0C828", items: ["Piquer la voiture du flic"] },
+    { label: "C", color: "#50AA5A", items: ["Braquage de supérette"] },
+  ],
+  cta: "Et toi, c'était quoi ta raison ?",
+  source: "Source : mon casier judiciaire",
+  bg: "gta6_launch.mp4", bgFrom: 46.8, bgRate: 0.4,
+  reveal: [26, 54, 82, 125],
+  music: "urban_patron_saint_of_heists.mp3",
+};
+
+
 // 6 Dec — WoW Forever shot-first list (FrameList) for 11 Dec. Shots: adventure 26.6 s tauren running across a field at sunset ·
 // adventure 38.0 s bats flying over the sunset · overview 13.0 s group of ogres with maces · adventure 48.3 s three characters around a campfire ·
 // overview 21.5 s caster fighting a giant stone golem
@@ -521,6 +539,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowPull" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowPull} />
       <Composition id="FrameGtaSeme" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaSeme} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
+      <Composition id="TierGtaEtoiles" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaEtoiles} />
     </>
   );
 };
