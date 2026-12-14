@@ -485,6 +485,22 @@ const lWowLevel: FrameListProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "epic_boss_battle.mp3",
 };
 
+// 14 Dec — WoW Forever shot-first list, for 17 Dec. Adventure 147.3 quest window (dwarves) / 168.3 big ship at harbour /
+// 174.3 character on ship deck staring at the sea / overview 185.0 players lying by a campfire / adventure 162.6 two friends on a cliff, sunrise over the sea
+const lWowUneQuete: FrameListProps = {
+  title: ["Moi sur WoW Forever :", "« juste UNE quête", "et je dors »"],
+  steps: [
+    { time: "23h00", text: ["j'accepte UNE quête"], shot: { src: "wowf_adventure.mp4", from: 147.3, rate: 0.7 } },
+    { time: "23h40", text: ["je prends le bateau"], shot: { src: "wowf_adventure.mp4", from: 168.3, rate: 0.8 } },
+    { time: "0h30", text: ["je regarde la mer", "depuis le pont"], shot: { src: "wowf_adventure.mp4", from: 174.3, rate: 0.8 } },
+    { time: "2h00", text: ["petite sieste", "au feu de camp"], shot: { src: "wowf_overview.mp4", from: 185.0, rate: 0.7 } },
+    { time: "6h00", text: ["Le soleil se lève.", "Quête toujours", "pas rendue."], shot: { src: "wowf_adventure.mp4", from: 162.6, rate: 0.6 } },
+  ],
+  at: [0, 45, 90, 135, 180],
+  punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -540,6 +556,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaSeme" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaSeme} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
       <Composition id="TierGtaEtoiles" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaEtoiles} />
+      <Composition id="FrameListWowUneQuete" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowUneQuete} />
     </>
   );
 };
