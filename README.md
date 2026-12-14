@@ -37,3 +37,6 @@ WoW overview extra shots: 203.28–204.95 one armored character vs ONE small blu
 
 ## 10 Dec
 `trailers/gta6_launch_chase.mp4` = pre-cut of Launch trailer 46.88–47.94 s (green supercar speeds past, white Vice City police car drifts after it, 3 quick angles), 0.5x + last frame held 1.4 s (3.57 s) · `trailers/gta6_t2_dance.mp4` = pre-cut of Trailer 2 150.85–152.5 s (guy in teal T-shirt + yellow cap doing a happy dance in a garage, sparks behind), 0.65x + 0.5 s hold (3.1 s). Copy to remotion/public/. Used in FrameGtaSeme. Other unused t2 shots: 148.3–149.25 dirt bike wheelie on a highway at dusk · 149.5–150.8 woman driving a convertible, passenger leaning out.
+
+## 14 Dec
+Used in FrameListWowNeed (17 Dec): overview 217.3 dungeon gate with blue banners · overview 197.0 group fight in an autumn forest · adventure 61.0 dead purple creature with golden loot beam · overview 205.2 dwarf hunter with bow + white bird pet (bird leaves ~207.3). Also checked: adventure 147.3 quest window with dwarves, 168.3 ship at harbour, 174.3 deck, 162.6 sunrise cliff (FrameListWowUneQuete, dropped as too close to FrameWowQuete).
