@@ -501,6 +501,22 @@ const lWowUneQuete: FrameListProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3",
 };
 
+// 14 Dec — WoW Forever shot-first list, for 17 Dec (replaces FrameListWowUneQuete, too close to FrameWowQuete of 4 Dec).
+// Overview 217.3 dungeon gate with banners / overview 197.0 group fight in a forest / adventure 61.0 dead purple creature with golden loot beam /
+// overview 205.2 dwarf hunter with bow + his white bird pet
+const lWowNeed: FrameListProps = {
+  title: ["Moi en donjon", "sur WoW Forever :"],
+  steps: [
+    { time: "21h00", text: ["on entre", "dans le donjon"], shot: { src: "wowf_overview.mp4", from: 217.3, rate: 0.8 } },
+    { time: "21h40", text: ["on se bat", "comme des fous"], shot: { src: "wowf_overview.mp4", from: 197.0, rate: 0.7 } },
+    { time: "22h30", text: ["le boss tombe…", "LOOT !"], shot: { src: "wowf_adventure.mp4", from: 61.0, rate: 0.6 } },
+    { time: "22h31", text: ["Le chasseur : « need,", "c'est pour", "mon familier »"], shot: { src: "wowf_overview.mp4", from: 205.2, rate: 0.6 } },
+  ],
+  at: [0, 45, 90, 135],
+  punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "comedy_silly_boy.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -557,6 +573,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
       <Composition id="TierGtaEtoiles" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaEtoiles} />
       <Composition id="FrameListWowUneQuete" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowUneQuete} />
+      <Composition id="FrameListWowNeed" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowNeed} />
     </>
   );
 };
