@@ -421,6 +421,16 @@ const fWowPull: MemeFrameProps = {
   music: "comedy_busybody.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
 };
 
+// 15 Dec — WoW shot-first meme for 18 Dec. adventure 233.25 s a group of players running on foot down a dirt road (shot 233.2–237.33) /
+// adventure 244.1 s one player on an armoured white horse riding along a road with players on foot running beside him (shot to ~248.3, 0.8x)
+const fWowMonture: MemeFrameProps = {
+  setupLines: ["Toute la guilde", "sur WoW Forever,", "niveau 39 : à pied"],
+  setupShot: { src: "wowf_adventure.mp4", from: 233.25 },
+  punchAt: 100, punchShot: { src: "wowf_adventure.mp4", from: 244.1, rate: 0.8 },
+  punchLines: ["Le premier", "qui passe niveau 40 :"], punchColor: "#F0C828",
+  music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3", endSfx: "bruh",
+};
+
 // 10 Dec — GTA 6 shot-first meme for 15 Dec. Pre-cut public/gta6_launch_chase.mp4 = launch trailer 46.88–47.94 s
 // (green supercar speeds by, white Vice City police car drifts after it, 3 angles) at 0.5x + last frame held 1.4 s /
 // pre-cut public/gta6_t2_dance.mp4 = Trailer 2 150.85–152.5 s (guy in teal T-shirt + cap doing a happy dance in a garage) at 0.65x + 0.5 s hold
@@ -574,6 +584,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TierGtaEtoiles" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaEtoiles} />
       <Composition id="FrameListWowUneQuete" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowUneQuete} />
       <Composition id="FrameListWowNeed" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowNeed} />
+      <Composition id="FrameWowMonture" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMonture} />
     </>
   );
 };
