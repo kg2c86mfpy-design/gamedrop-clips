@@ -442,6 +442,15 @@ const fGtaSeme: MemeFrameProps = {
   music: "action_city_run.mp3", punchMusic: "urban_funky_energy_loop.mp3",
 };
 
+// 16 Dec — meme for 19 Dec. Shot first: launch trailer 11.75 s guy on the phone in a marina car park → 48.7 s dirt bike leaping off the elevated rail line
+const fGtaRaccourci: MemeFrameProps = {
+  setupLines: ["Mon pote au tel sur GTA 6 :", "« t'es où ?", "on t'attend en bas ! »"],
+  setupShot: { src: "gta6_launch.mp4", from: 11.75, rate: 0.5 },
+  punchAt: 100, punchShot: { src: "gta6_launch.mp4", from: 48.7, rate: 0.5 },
+  punchLines: ["Moi : « j'arrive,", "je prends le raccourci »"], punchColor: "#FF4FA3",
+  music: "urban_backbeat.mp3", punchMusic: "action_city_run.mp3",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -579,6 +588,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaJetski" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaJetski} />
       <Composition id="FrameWowACote" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowACote} />
       <Composition id="FrameWowPull" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowPull} />
+      <Composition id="FrameGtaRaccourci" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaRaccourci} />
       <Composition id="FrameGtaSeme" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaSeme} />
       <Composition id="TierWowMorts" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowMorts} />
       <Composition id="TierGtaEtoiles" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaEtoiles} />
