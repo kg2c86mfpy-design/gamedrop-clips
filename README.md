@@ -40,3 +40,6 @@ WoW overview extra shots: 203.28–204.95 one armored character vs ONE small blu
 
 ## 14 Dec
 Used in FrameListWowNeed (17 Dec): overview 217.3 dungeon gate with blue banners · overview 197.0 group fight in an autumn forest · adventure 61.0 dead purple creature with golden loot beam · overview 205.2 dwarf hunter with bow + white bird pet (bird leaves ~207.3). Also checked: adventure 147.3 quest window with dwarves, 168.3 ship at harbour, 174.3 deck, 162.6 sunrise cliff (FrameListWowUneQuete, dropped as too close to FrameWowQuete).
+
+## 16 Dec
+Launch trailer extra shots: 11.65–13.45 guy in tank top + backwards cap on the phone in a marina car park (setup in FrameGtaRaccourci, from 11.75 at 0.5x; cut to seaplane ~13.5) · 48.2–50.05 dirt bike riding along the elevated rail line, leaps into the air, lands 50.1 (punch in FrameGtaRaccourci, from 48.7 at 0.5x; cut to alley bike ~50.2) · 14–15 man on a dock looking at a seaplane · 55 pink ultralight over the beach (unused).
