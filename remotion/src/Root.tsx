@@ -431,6 +431,16 @@ const fWowMonture: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "epic_heroic_adventure.mp3", endSfx: "bruh",
 };
 
+// 17 Dec — WoW shot-first meme for 20 Dec. Setup = adventure trailer 89.3 s (two players walking along a foggy beach),
+// punch = overview trailer 171.6 s (character jumps off a tower and floats down with slow fall). Mage class colour on the punch.
+const fWowMage: MemeFrameProps = {
+  setupLines: ["La guilde sur WoW Forever :", "« on fait le grand tour", "à pied, 10 min »"],
+  setupShot: { src: "wowf_adventure.mp4", from: 89.3 },
+  punchAt: 100, punchShot: { src: "wowf_overview.mp4", from: 171.6 },
+  punchLines: ["Le mage du groupe :"], punchColor: "#69CCF0",
+  music: "comedy_busybody.mp3", punchMusic: "epic_honor_bound.mp3", endSfx: "anime-wow",
+};
+
 // 10 Dec — GTA 6 shot-first meme for 15 Dec. Pre-cut public/gta6_launch_chase.mp4 = launch trailer 46.88–47.94 s
 // (green supercar speeds by, white Vice City police car drifts after it, 3 angles) at 0.5x + last frame held 1.4 s /
 // pre-cut public/gta6_t2_dance.mp4 = Trailer 2 150.85–152.5 s (guy in teal T-shirt + cap doing a happy dance in a garage) at 0.65x + 0.5 s hold
@@ -595,6 +605,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListWowUneQuete" component={FrameList} durationInFrames={265} fps={30} width={1080} height={1920} defaultProps={lWowUneQuete} />
       <Composition id="FrameListWowNeed" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowNeed} />
       <Composition id="FrameWowMonture" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMonture} />
+      <Composition id="FrameWowMage" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMage} />
     </>
   );
 };
