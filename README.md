@@ -43,3 +43,6 @@ Used in FrameListWowNeed (17 Dec): overview 217.3 dungeon gate with blue banners
 
 ## 16 Dec
 Launch trailer extra shots: 11.65–13.45 guy in tank top + backwards cap on the phone in a marina car park (setup in FrameGtaRaccourci, from 11.75 at 0.5x; cut to seaplane ~13.5) · 48.2–50.05 dirt bike riding along the elevated rail line, leaps into the air, lands 50.1 (punch in FrameGtaRaccourci, from 48.7 at 0.5x; cut to alley bike ~50.2) · 14–15 man on a dock looking at a seaplane · 55 pink ultralight over the beach (unused).
+
+## 17 Dec
+Used in FrameWowMage (20 Dec): adventure 89.3–92.6 two players walking along a foggy beach (setup, 1x; cut from the cobblestone road at 88.5) · overview 171.6–174.3 character on a tower top leaps off and floats down with a magic slow-fall cloud (punch, 1x; continues gliding over a river/coast 175.5–178.5, cut to a ship deck at 179). Also seen: overview 48.5–51.5 warlock summons a voidwalker on red ground · adventure 274–277 characters swimming in green water · adventure 217–219 small character with arms up on a ship deck (all unused).
