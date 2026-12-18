@@ -546,6 +546,24 @@ const lWowNeed: FrameListProps = {
   music: "comedy_mischief_loop.mp3", punchMusic: "comedy_silly_boy.mp3",
 };
 
+
+// 18 Dec — WoW Forever tier list #6 for 21 Dec (Christmas week). bg = adventure trailer 301 s raid group vs big armored boss, blurred.
+const wowNoel: TierListProps = {
+  title: ["Meilleure excuse pour", "rater le repas de Noël"],
+  subtitle: "Tier list WoW Forever #6",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["« Le raid a besoin de moi »"] },
+    { label: "A", color: "#F48C06", items: ["« Je suis le heal, là »"] },
+    { label: "B", color: "#F0C828", items: ["« Je suis en file donjon »"] },
+    { label: "C", color: "#50AA5A", items: ["« Je finis ma quête »"] },
+  ],
+  cta: "Et toi, t'as déjà raté Noël pour WoW ?",
+  source: "Source : ma mère, chaque année",
+  bg: "wowf_adventure.mp4", bgFrom: 301, bgRate: 0.4,
+  reveal: [26, 54, 82, 125],
+  music: "comedy_mischief_loop.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -606,6 +624,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListWowNeed" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowNeed} />
       <Composition id="FrameWowMonture" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMonture} />
       <Composition id="FrameWowMage" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMage} />
+      <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
     </>
   );
 };
