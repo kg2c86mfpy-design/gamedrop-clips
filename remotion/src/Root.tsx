@@ -461,6 +461,16 @@ const fGtaRaccourci: MemeFrameProps = {
   music: "urban_backbeat.mp3", punchMusic: "action_city_run.mp3",
 };
 
+// 19 Dec — GTA 6 shot-first meme for 22 Dec. Shot first: pre-cut public/gta6_t1_aerial.mp4 = Trailer 1 31.07–32.52 s night aerial of Vice City (island causeway, skyline lights; cuts at 31.03 / 32.57) at 0.5x + 0.6 s hold →
+// pre-cut public/gta6_launch_iguana.mp4 = launch trailer 20.53–21.70 s (big green iguana crossing a road, close-up) at 0.5x + 0.5 s hold
+const fGtaIguane: MemeFrameProps = {
+  setupLines: ["Rockstar : « 10 ans", "de travail, la ville", "la plus détaillée", "de l'histoire »"],
+  setupShot: { src: "gta6_t1_aerial.mp4", from: 0 },
+  punchAt: 100, punchShot: { src: "gta6_launch_iguana.mp4", from: 0 },
+  punchLines: ["Moi pendant 2 h :", "« attends, je suis l'iguane »"], punchColor: "#7CFC5A",
+  music: "epic_kings_trailer.mp3", punchMusic: "comedy_lurking_sloth.mp3",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -624,6 +634,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListWowNeed" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowNeed} />
       <Composition id="FrameWowMonture" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMonture} />
       <Composition id="FrameWowMage" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMage} />
+      <Composition id="FrameGtaIguane" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaIguane} />
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
     </>
   );
