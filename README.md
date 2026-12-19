@@ -46,3 +46,6 @@ Launch trailer extra shots: 11.65–13.45 guy in tank top + backwards cap on the
 
 ## 17 Dec
 Used in FrameWowMage (20 Dec): adventure 89.3–92.6 two players walking along a foggy beach (setup, 1x; cut from the cobblestone road at 88.5) · overview 171.6–174.3 character on a tower top leaps off and floats down with a magic slow-fall cloud (punch, 1x; continues gliding over a river/coast 175.5–178.5, cut to a ship deck at 179). Also seen: overview 48.5–51.5 warlock summons a voidwalker on red ground · adventure 274–277 characters swimming in green water · adventure 217–219 small character with arms up on a ship deck (all unused).
+
+## 19 Dec
+`trailers/gta6_t1_aerial.mp4` = pre-cut of Trailer 1 31.07–32.52 s (night aerial of Vice City: island causeway, lit streets, skyline; shot cuts at 31.03 / 32.57), 0.5x + 0.6 s hold (3.5 s) · `trailers/gta6_launch_iguana.mp4` = pre-cut of Launch trailer 20.53–21.70 s (close-up of a big green iguana crossing a road, red car approaching behind from ~21.6; cut from the lowrider at 20.50), 0.5x + 0.5 s hold (2.9 s). Copy to remotion/public/. Used in FrameGtaIguane (22 Dec). Other unused: launch 18.5–20.45 green lowrider with 3 guys · launch 55–56 pink biplane with smoke over the beach · launch 56.5–57.5 tattooed guy working out on a cable machine · launch 40–41.5 couple leaning on a red sports car.
