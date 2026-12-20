@@ -49,3 +49,6 @@ Used in FrameWowMage (20 Dec): adventure 89.3–92.6 two players walking along a
 
 ## 19 Dec
 `trailers/gta6_t1_aerial.mp4` = pre-cut of Trailer 1 31.07–32.52 s (night aerial of Vice City: island causeway, lit streets, skyline; shot cuts at 31.03 / 32.57), 0.5x + 0.6 s hold (3.5 s) · `trailers/gta6_launch_iguana.mp4` = pre-cut of Launch trailer 20.53–21.70 s (close-up of a big green iguana crossing a road, red car approaching behind from ~21.6; cut from the lowrider at 20.50), 0.5x + 0.5 s hold (2.9 s). Copy to remotion/public/. Used in FrameGtaIguane (22 Dec). Other unused: launch 18.5–20.45 green lowrider with 3 guys · launch 55–56 pink biplane with smoke over the beach · launch 56.5–57.5 tattooed guy working out on a cable machine · launch 40–41.5 couple leaning on a red sports car.
+
+## 20 Dec
+Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy village with snow-covered fir trees, tiny character walking (from 239.5, 0.8x; cut from lava at 239.3, to ice cave portal at 243.5) · 201.0–201.95 white polar bear in snow facing a caster (from 201.0, 0.55x; bear turns red-lit from 202.0) · 185.6–189 players lying around a campfire at night (from 185.7, 0.7x) · 13.05–14.6 small red-robed character surrounded by three giant ogres in a stone hall (punch « la belle-famille », from 13.1, 0.5x).
