@@ -557,6 +557,22 @@ const lWowNeed: FrameListProps = {
 };
 
 
+// 20 Dec — WoW Forever shot-first list for 23 Dec (Christmas week). Overview: 239.5 snowy village with fir trees, tiny walker /
+// 201.0 white polar bear in snow facing a caster (bear turns red-lit at 202.0) / 185.7 players lying around a campfire at night /
+// 13.1 small red-robed character surrounded by giant ogres in a tavern (cut ~14.6)
+const lWowReveillon: FrameListProps = {
+  title: ["Mon réveillon de Noël", "sur WoW Forever :"],
+  steps: [
+    { time: "18h00", text: ["balade dans", "la neige"], shot: { src: "wowf_overview.mp4", from: 239.5, rate: 0.8 } },
+    { time: "19h00", text: ["je croise", "un ours polaire"], shot: { src: "wowf_overview.mp4", from: 201.0, rate: 0.55 } },
+    { time: "20h00", text: ["veillée au", "coin du feu"], shot: { src: "wowf_overview.mp4", from: 185.7, rate: 0.7 } },
+    { time: "21h00", text: ["Moi au repas avec", "la belle-famille"], shot: { src: "wowf_overview.mp4", from: 13.1, rate: 0.5 } },
+  ],
+  at: [0, 45, 90, 135],
+  punchColor: "#F0C828",
+  music: "comedy_spring_chicken.mp3", punchMusic: "comedy_lurking_sloth.mp3",
+};
+
 // 18 Dec — WoW Forever tier list #6 for 21 Dec (Christmas week). bg = adventure trailer 301 s raid group vs big armored boss, blurred.
 const wowNoel: TierListProps = {
   title: ["Meilleure excuse pour", "rater le repas de Noël"],
@@ -635,6 +651,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowMonture" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMonture} />
       <Composition id="FrameWowMage" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMage} />
       <Composition id="FrameGtaIguane" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaIguane} />
+      <Composition id="FrameListWowReveillon" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowReveillon} />
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
     </>
   );
