@@ -52,3 +52,6 @@ Used in FrameWowMage (20 Dec): adventure 89.3–92.6 two players walking along a
 
 ## 20 Dec
 Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy village with snow-covered fir trees, tiny character walking (from 239.5, 0.8x; cut from lava at 239.3, to ice cave portal at 243.5) · 201.0–201.95 white polar bear in snow facing a caster (from 201.0, 0.55x; bear turns red-lit from 202.0) · 185.6–189 players lying around a campfire at night (from 185.7, 0.7x) · 13.05–14.6 small red-robed character surrounded by three giant ogres in a stone hall (punch « la belle-famille », from 13.1, 0.5x).
+
+## 21 Dec
+`trailers/wowf_ov_santa.mp4` = pre-cut of overview 192.72–193.68 s (troll mage in red-and-gold robes sitting in the snow, stands up with glowing hands; cuts 192.7 / 193.7), 0.5x + 1.5 s hold (3.43 s) · `trailers/wowf_ov_peluche.mp4` = pre-cut of overview 210.80–212.05 s (giant fluffy white-blue beast charging toward the camera at night, players behind; cut from the dungeon fight at 210.77), 0.55x + 0.6 s hold (2.9 s). Copy to remotion/public/. Used in FrameWowPeluche (24 Dec). Also seen: overview 208–210.77 two characters fighting in a stone dungeon (unused).
