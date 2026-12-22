@@ -482,6 +482,17 @@ const fWowPeluche: MemeFrameProps = {
   music: "epic_heroic_adventure.mp3", punchMusic: "comedy_monsters_in_hotel.mp3", endSfx: "bruh",
 };
 
+// 22 Dec — GTA 6 shot-first meme for 25 Dec (Christmas Day). Shot first: pre-cut public/gta6_t2_tonton.mp4 = Trailer 2 13.70–18.80 s
+// (older man in a Hawaiian shirt by a grey pickup, talking and waving his arm), letterbox cropped →
+// pre-cut public/gta6_t2_toit.mp4 = Trailer 2 11.50–13.63 s (shirtless guy climbing up a ladder onto a roof), letterbox cropped + 0.6 s hold
+const fGtaTonton: MemeFrameProps = {
+  setupLines: ["Tonton au repas de Noël :", "« de mon temps, on", "jouait dehors, nous ! »"],
+  setupShot: { src: "gta6_t2_tonton.mp4", from: 0.1 },
+  punchAt: 100, punchShot: { src: "gta6_t2_toit.mp4", from: 0, rate: 0.8 },
+  punchLines: ["Moi, 2 min plus tard :", "je m'enfuis par le toit"], punchColor: "#FF4FA3",
+  music: "comedy_busybody.mp3", punchMusic: "comedy_silly_boy.mp3", endSfx: "bruh",
+};
+
 // 5 Dec — Tier list #4 for 10 Dec. bg = WoW Forever Game Overview trailer 197 s (group fight in a forest), blurred
 const wowMorts: TierListProps = {
   title: ["Pire façon de mourir", "sur WoW Forever"],
@@ -664,6 +675,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaIguane" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaIguane} />
       <Composition id="FrameWowPeluche" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowPeluche} />
       <Composition id="FrameListWowReveillon" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowReveillon} />
+      <Composition id="FrameGtaTonton" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaTonton} />
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
     </>
   );
