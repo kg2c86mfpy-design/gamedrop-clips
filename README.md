@@ -55,3 +55,6 @@ Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy villa
 
 ## 21 Dec
 `trailers/wowf_ov_santa.mp4` = pre-cut of overview 192.72–193.68 s (troll mage in red-and-gold robes sitting in the snow, stands up with glowing hands; cuts 192.7 / 193.7), 0.5x + 1.5 s hold (3.43 s) · `trailers/wowf_ov_peluche.mp4` = pre-cut of overview 210.80–212.05 s (giant fluffy white-blue beast charging toward the camera at night, players behind; cut from the dungeon fight at 210.77), 0.55x + 0.6 s hold (2.9 s). Copy to remotion/public/. Used in FrameWowPeluche (24 Dec). Also seen: overview 208–210.77 two characters fighting in a stone dungeon (unused).
+
+## 22 Dec
+`trailers/gta6_t2_tonton.mp4` = pre-cut of Trailer 2 13.70–18.80 s (older man in a Hawaiian shirt by a grey pickup, talking and waving his arm; cut at 13.67 / 18.83), letterbox cropped to 1920×864 · `trailers/gta6_t2_toit.mp4` = pre-cut of Trailer 2 11.50–13.63 s (shirtless guy in camo shorts climbing a yellow ladder onto a roof by the water; cut 11.47 / 13.67), cropped + 0.6 s hold. Copy to remotion/public/. Used in FrameGtaTonton (25 Dec). Note: Trailer 2 has 108 px black bars top and bottom (crop=1920:864:0:108). Also seen: t2 10.6–11.4 same older man walking to his pickup (unused).
