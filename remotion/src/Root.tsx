@@ -612,6 +612,24 @@ const wowNoel: TierListProps = {
   music: "comedy_mischief_loop.mp3",
 };
 
+// 23 Dec — Tier list #7 for 26 Dec « Le 26 décembre sur WoW : meilleure façon de digérer » (S = déco à l'auberge, revealed last).
+// bg = WoW Forever overview trailer 185.7 s (players lying by a campfire, resting), blurred
+const wowDigerer: TierListProps = {
+  title: ["Le 26, pour digérer", "sur WoW Forever"],
+  subtitle: "Tier list WoW Forever #7",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["Me déco à l'auberge (bonus repos)"] },
+    { label: "A", color: "#F48C06", items: ["Farmer en /suivre derrière un pote"] },
+    { label: "B", color: "#F0C828", items: ["Pêcher 3 h sur le ponton"] },
+    { label: "C", color: "#50AA5A", items: ["Tank un donjon"] },
+  ],
+  cta: "Et toi, tu digères comment le 26 ?",
+  source: "Source : 3 parts de bûche",
+  bg: "wowf_overview.mp4", bgFrom: 185.7, bgRate: 0.4,
+  reveal: [26, 54, 82, 125],
+  music: "comedy_mischief_loop.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -677,6 +695,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListWowReveillon" component={FrameList} durationInFrames={220} fps={30} width={1080} height={1920} defaultProps={lWowReveillon} />
       <Composition id="FrameGtaTonton" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaTonton} />
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
+      <Composition id="TierWowDigerer" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowDigerer} />
     </>
   );
 };
