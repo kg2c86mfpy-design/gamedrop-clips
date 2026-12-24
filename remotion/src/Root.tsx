@@ -630,6 +630,18 @@ const wowDigerer: TierListProps = {
   music: "comedy_mischief_loop.mp3",
 };
 
+
+// 24 Dec — GTA 6 shot-first meme for 27 Dec. Pre-cuts of the Launch trailer (letterbox cropped 1920x960):
+// gta6_launch_balcon.mp4 = 66.42–67.82 s couple embracing on a balcony at sunset, 0.45x + 0.3 s hold;
+// gta6_launch_boom.mp4 = 52.36–53.46 s helicopter explodes over the night skyline behind a man on a rooftop, 0.5x + 0.9 s hold.
+const fGtaPetards: MemeFrameProps = {
+  setupLines: ["Mon plan pour le 31 :", "soirée tranquille", "en amoureux"],
+  setupShot: { src: "gta6_launch_balcon.mp4", from: 0 },
+  punchAt: 98, punchShot: { src: "gta6_launch_boom.mp4", from: 0 },
+  punchLines: ["Les voisins avec", "leurs pétards :"], punchColor: "#FF6B3D",
+  music: "comedy_lurking_sloth.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "vine-boom",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -696,6 +708,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaTonton" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaTonton} />
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
       <Composition id="TierWowDigerer" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowDigerer} />
+      <Composition id="FrameGtaPetards" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPetards} />
     </>
   );
 };
