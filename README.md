@@ -58,3 +58,6 @@ Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy villa
 
 ## 22 Dec
 `trailers/gta6_t2_tonton.mp4` = pre-cut of Trailer 2 13.70–18.80 s (older man in a Hawaiian shirt by a grey pickup, talking and waving his arm; cut at 13.67 / 18.83), letterbox cropped to 1920×864 · `trailers/gta6_t2_toit.mp4` = pre-cut of Trailer 2 11.50–13.63 s (shirtless guy in camo shorts climbing a yellow ladder onto a roof by the water; cut 11.47 / 13.67), cropped + 0.6 s hold. Copy to remotion/public/. Used in FrameGtaTonton (25 Dec). Note: Trailer 2 has 108 px black bars top and bottom (crop=1920:864:0:108). Also seen: t2 10.6–11.4 same older man walking to his pickup (unused).
+
+## 24 Dec
+`trailers/gta6_launch_balcon.mp4` = pre-cut of Launch trailer 66.42–67.82 s (couple embracing on a balcony at sunset, sea behind; cuts 66.40 / 67.87), letterbox cropped 1920×960, 0.45x + 0.3 s hold (3.43 s) · `trailers/gta6_launch_boom.mp4` = pre-cut of Launch trailer 52.36–53.46 s (man with a rifle on a night rooftop, helicopter behind him explodes over the skyline from ~52.6; cuts 52.27 / 53.53), cropped, 0.5x + 0.9 s hold (3.1 s). Copy to remotion/public/. Used in FrameGtaPetards (27 Dec). Note: the Launch trailer has 60 px black bars (crop=1920:960:0:60).
