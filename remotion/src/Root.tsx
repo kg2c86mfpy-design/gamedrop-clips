@@ -642,6 +642,17 @@ const fGtaPetards: MemeFrameProps = {
   music: "comedy_lurking_sloth.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "vine-boom",
 };
 
+// 25 Dec — WoW shot-first meme for 28 Dec. Shot first: overview 52.15 s = big tauren jogging toward the camera in a
+// grassy field at dusk (0.5x; dissolve in ~51.9, out ~54.0) → overview 185.7 s = players at a campfire, one lying face-down
+// in the grass in the foreground (0.7x; shot runs to ~189).
+const fWowFooting: MemeFrameProps = {
+  setupLines: ["28 décembre :", "« je vais courir pour", "éliminer la bûche »"],
+  setupShot: { src: "wowf_overview.mp4", from: 52.15, rate: 0.5 },
+  punchAt: 100, punchShot: { src: "wowf_overview.mp4", from: 185.7, rate: 0.7 },
+  punchLines: ["Moi au bout", "de 200 mètres :"], punchColor: "#FFC400",
+  music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -709,6 +720,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TierWowNoel" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowNoel} />
       <Composition id="TierWowDigerer" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowDigerer} />
       <Composition id="FrameGtaPetards" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPetards} />
+      <Composition id="FrameWowFooting" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowFooting} />
     </>
   );
 };
