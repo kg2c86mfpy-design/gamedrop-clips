@@ -653,6 +653,22 @@ const fWowFooting: MemeFrameProps = {
   music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
 };
 
+// 26 Dec — GTA 6 shot-first list for 29 Dec (New Year resolutions). Shots first, all letterbox-cropped pre-cuts:
+// gta6_t2_muscu = Trailer 2 38.40–41.40 guy bench-pressing on a beach gym · gta6_t2_route = Trailer 2 34.70–38.10 calm
+// highway driving POV, hands on the wheel · gta6_t1_news = Trailer 1 63.60–64.50 Weazel News « NO (OVER) TURNING ZONE! »
+// aerial of a crash with an overturned car, 0.4x + 0.8 s hold.
+const lGtaResolutions: FrameListProps = {
+  title: ["Mes résolutions 2027", "sur GTA 6 :"],
+  steps: [
+    { time: "1er janvier", text: ["je me mets", "à la muscu"], shot: { src: "gta6_t2_muscu.mp4", from: 0, rate: 0.7 } },
+    { time: "2 janvier", text: ["je conduis", "prudemment"], shot: { src: "gta6_t2_route.mp4", from: 0, rate: 0.8 } },
+    { time: "3 janvier", text: ["Moi aux infos :"], shot: { src: "gta6_t1_news.mp4", from: 0 } },
+  ],
+  at: [0, 50, 100],
+  punchColor: "#FF6B3D",
+  music: "urban_funky_energy_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -721,6 +737,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TierWowDigerer" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={wowDigerer} />
       <Composition id="FrameGtaPetards" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPetards} />
       <Composition id="FrameWowFooting" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowFooting} />
+      <Composition id="FrameListGtaResolutions" component={FrameList} durationInFrames={185} fps={30} width={1080} height={1920} defaultProps={lGtaResolutions} />
     </>
   );
 };
