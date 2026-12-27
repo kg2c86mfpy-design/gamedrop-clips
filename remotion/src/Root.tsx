@@ -669,6 +669,17 @@ const lGtaResolutions: FrameListProps = {
   music: "urban_funky_energy_loop.mp3", punchMusic: "comedy_lurking_sloth.mp3",
 };
 
+// 27 Dec — WoW Forever shot-first meme for 30 Dec (New Year's Eve countdown vs the guild raiding at midnight). Shots first:
+// adventure 213.5–217.2 crowd of players standing on a ship deck, waiting (cut 213.45 / 217.25) · adventure 301.25–303.9
+// raid group fighting a big golden armored boss in a dark hall (crossfade in until ~301.2, cut ~304).
+const fWowMinuit: MemeFrameProps = {
+  setupLines: ["31 décembre, 23h59 :", "tout le monde attend", "le décompte"],
+  setupShot: { src: "wowf_adventure.mp4", from: 213.6, rate: 0.7 },
+  punchAt: 100, punchShot: { src: "wowf_adventure.mp4", from: 301.3, rate: 0.7 },
+  punchLines: ["Ma guilde", "à minuit :"], punchColor: "#FFC400",
+  music: "comedy_busybody.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -738,6 +749,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaPetards" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaPetards} />
       <Composition id="FrameWowFooting" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowFooting} />
       <Composition id="FrameListGtaResolutions" component={FrameList} durationInFrames={185} fps={30} width={1080} height={1920} defaultProps={lGtaResolutions} />
+      <Composition id="FrameWowMinuit" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMinuit} />
     </>
   );
 };
