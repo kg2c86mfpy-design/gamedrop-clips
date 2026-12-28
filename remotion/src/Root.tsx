@@ -680,6 +680,25 @@ const fWowMinuit: MemeFrameProps = {
   music: "comedy_busybody.mp3", punchMusic: "epic_boss_battle.mp3", endSfx: "bruh",
 };
 
+
+// 28 Dec — GTA 6 tier list #8 for 31 Dec (New Year's Eve). Background shot: Trailer 1 31.1–32.5 s = night aerial of Vice City
+// (lit streets, causeway, skyline over the water), 0.2x so the single shot covers the whole video.
+const gtaMinuit: TierListProps = {
+  title: ["Où passer minuit", "sur GTA 6"],
+  subtitle: "Tier list GameDrop #8",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["En course-poursuite avec les flics"] },
+    { label: "A", color: "#F48C06", items: ["Sur un jet ski en pleine mer"] },
+    { label: "B", color: "#F0C828", items: ["Sur un toit de Vice City"] },
+    { label: "C", color: "#50AA5A", items: ["À la plage avec les potes"] },
+  ],
+  cta: "Et toi, tu passes minuit où ?",
+  source: "Source : mes 5 étoiles du 1er janvier",
+  bg: "gta6_t1.mp4", bgFrom: 31.1, bgRate: 0.2,
+  reveal: [26, 54, 82, 125],
+  music: "urban_funky_energy_loop.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -750,6 +769,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowFooting" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowFooting} />
       <Composition id="FrameListGtaResolutions" component={FrameList} durationInFrames={185} fps={30} width={1080} height={1920} defaultProps={lGtaResolutions} />
       <Composition id="FrameWowMinuit" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMinuit} />
+      <Composition id="TierGtaMinuit" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaMinuit} />
     </>
   );
 };
