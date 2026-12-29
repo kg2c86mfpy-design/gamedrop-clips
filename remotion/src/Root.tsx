@@ -699,6 +699,17 @@ const gtaMinuit: TierListProps = {
   music: "urban_funky_energy_loop.mp3",
 };
 
+// 29 Dec — WoW Forever shot-first meme for 1 Jan 2027 (New Year's resolution). Shot first:
+// pre-cut public/wowf_adv_serment.mp4 = adventure 84.24–85.76 s (night elf seen from behind on a cobblestone square raises her hand, like taking an oath; cuts 84.2 / 85.8), 0.5x + 0.4 s hold
+// pre-cut public/wowf_ov_marchand.mp4 = overview 46.25–48.15 s (robed character at a shop counter, orc shopkeeper behind it, spreads her arms in a shrug), 0.65x + 0.3 s hold
+const fWowSerment: MemeFrameProps = {
+  setupLines: ["1er janvier :", "« je jure que cette année", "je garde mon or »"],
+  setupShot: { src: "wowf_adv_serment.mp4", from: 0 },
+  punchAt: 100, punchShot: { src: "wowf_ov_marchand.mp4", from: 0 },
+  punchLines: ["2 janvier, au marchand :", "plus une pièce"], punchColor: "#FFC400",
+  music: "comedy_mischief_loop.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -770,6 +781,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameListGtaResolutions" component={FrameList} durationInFrames={185} fps={30} width={1080} height={1920} defaultProps={lGtaResolutions} />
       <Composition id="FrameWowMinuit" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMinuit} />
       <Composition id="TierGtaMinuit" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaMinuit} />
+      <Composition id="FrameWowSerment" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowSerment} />
     </>
   );
 };
