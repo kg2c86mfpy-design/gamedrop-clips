@@ -67,3 +67,6 @@ Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy villa
 
 ## 29 Dec
 `trailers/wowf_adv_serment.mp4` = pre-cut of adventure 84.24–85.76 s (night elf seen from behind on a cobblestone square, staff in hand, raises her hand like taking an oath; cuts 84.2 / 85.8), 0.5x + 0.4 s hold (3.47 s) · `trailers/wowf_ov_marchand.mp4` = pre-cut of overview 46.25–48.15 s (robed character at a shop counter, orc shopkeeper leaning behind it, spreads her arms in a shrug; crossfade in ends ~46.2, cut 48.3), 0.65x + 0.3 s hold (3.2 s). Copy to remotion/public/. Used in FrameWowSerment (1 Jan). Also seen: adventure 83.0–84.2 elf duo with glowing hands in a forest (unused).
+
+## 30 Dec
+`trailers/gta6_launch_salle.mp4` = pre-cut of Launch trailer 56.45–57.78 s (muscular shirtless guy training on a cable machine in a dark gym; cuts 56.40 / 57.83), letterbox cropped 1920×960, 0.42x + 0.2 s hold (3.4 s) · `trailers/gta6_launch_canape.mp4` = pre-cut of Launch trailer 57.88–59.18 s (guy in a tank top slumped on a sofa, snack in hand, soda cup + game controller on the table; cuts 57.83 / 59.23), cropped, 0.5x + 0.4 s hold (3.03 s). Copy to remotion/public/. Used in FrameGtaNewMe (2 Jan). Also seen: launch 59.23–60.5 two women in pink/purple ski masks holding rifles under neon light (unused).
