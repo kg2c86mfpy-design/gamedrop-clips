@@ -710,6 +710,18 @@ const fWowSerment: MemeFrameProps = {
   music: "comedy_mischief_loop.mp3", endSfx: "bruh",
 };
 
+// 30 Dec — GTA 6 shot-first meme for 2 Jan. Shot first: gta6_launch_salle = Launch trailer 56.45–57.78 s (muscular
+// shirtless guy training on a cable machine in a dark gym; cuts 56.40 / 57.83), cropped 1920×960, 0.42x + 0.2 s hold
+// (3.4 s) → gta6_launch_canape = Launch trailer 57.88–59.18 s (guy in a tank top slumped on a sofa, snack in hand,
+// soda cup and game controller on the table; cuts 57.83 / 59.23), cropped, 0.5x + 0.4 s hold (3.03 s).
+const fGtaNewMe: MemeFrameProps = {
+  setupLines: ["Tout le monde", "le 2 janvier :", "« new year, new me »"],
+  setupShot: { src: "gta6_launch_salle.mp4", from: 0 },
+  punchAt: 100, punchShot: { src: "gta6_launch_canape.mp4", from: 0 },
+  punchLines: ["Moi, la manette", "pas loin :"], punchColor: "#FF6B3D",
+  music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -782,6 +794,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowMinuit" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowMinuit} />
       <Composition id="TierGtaMinuit" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaMinuit} />
       <Composition id="FrameWowSerment" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowSerment} />
+      <Composition id="FrameGtaNewMe" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaNewMe} />
     </>
   );
 };
