@@ -70,3 +70,6 @@ Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy villa
 
 ## 30 Dec
 `trailers/gta6_launch_salle.mp4` = pre-cut of Launch trailer 56.45–57.78 s (muscular shirtless guy training on a cable machine in a dark gym; cuts 56.40 / 57.83), letterbox cropped 1920×960, 0.42x + 0.2 s hold (3.4 s) · `trailers/gta6_launch_canape.mp4` = pre-cut of Launch trailer 57.88–59.18 s (guy in a tank top slumped on a sofa, snack in hand, soda cup + game controller on the table; cuts 57.83 / 59.23), cropped, 0.5x + 0.4 s hold (3.03 s). Copy to remotion/public/. Used in FrameGtaNewMe (2 Jan). Also seen: launch 59.23–60.5 two women in pink/purple ski masks holding rifles under neon light (unused).
+
+## 31 Dec
+`trailers/wowf_adv_falaise.mp4` = pre-cut of adventure 162.50–163.75 s (two characters seen from behind on a cliff top watching the sunset over the sea; crossfade in ends ~162.45, camera pushes in from ~163.7), 0.45x + 0.6 s hold (3.4 s) · `trailers/wowf_adv_bateau.mp4` = pre-cut of adventure 224.70–226.40 s (big sailing ship moving away on open sea, lighthouse behind; dissolve from the dock ends ~224.6, dissolve to the map from ~226.5), 0.6x + 0.3 s hold (3.1 s). Copy to remotion/public/. Used in FrameWowVacances (3 Jan). Note: the INDEX sheet timestamps are right; 2:42 = 162 s, not 142 s.
