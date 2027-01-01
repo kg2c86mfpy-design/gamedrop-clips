@@ -73,3 +73,6 @@ Used in FrameListWowReveillon (23 Dec), all overview: 239.35–243.4 snowy villa
 
 ## 31 Dec
 `trailers/wowf_adv_falaise.mp4` = pre-cut of adventure 162.50–163.75 s (two characters seen from behind on a cliff top watching the sunset over the sea; crossfade in ends ~162.45, camera pushes in from ~163.7), 0.45x + 0.6 s hold (3.4 s) · `trailers/wowf_adv_bateau.mp4` = pre-cut of adventure 224.70–226.40 s (big sailing ship moving away on open sea, lighthouse behind; dissolve from the dock ends ~224.6, dissolve to the map from ~226.5), 0.6x + 0.3 s hold (3.1 s). Copy to remotion/public/. Used in FrameWowVacances (3 Jan). Note: the INDEX sheet timestamps are right; 2:42 = 162 s, not 142 s.
+
+## 1 Jan 2027
+`trailers/wowf_adv_lever.mp4` = pre-cut of adventure 26.40–28.70 s (sunrise over a meadow, tauren + a second character running off toward the sun; shot cuts at 26.2 / 28.75), 0.7x + 0.3 s hold (3.6 s) · `trailers/wowf_adv_au_sol.mp4` = pre-cut of adventure 112.75–114.30 s (red-robed character lying eyes closed on a stone floor by a fire, dwarf kneeling over them; cuts 112.7 / 114.35), cropped 1344×756 at x370 y260 and scaled to 1080p, gamma 1.25, 0.5x + 0.5 s hold (3.6 s). Used in FrameWowReprise (4 Jan). Other spotted: adventure 112.0–112.65 tauren sitting by a campfire at night in a tent village (unused).
