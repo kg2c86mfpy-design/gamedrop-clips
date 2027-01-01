@@ -729,6 +729,15 @@ const fGtaNewMe: MemeFrameProps = {
   music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "bruh",
 };
 
+// 1 Jan 2027 — WoW shot-first meme for Mon 4 Jan (la reprise). Setup: adventure 26.25–28.70 s, tauren + friend running across a meadow toward the sunrise (pre-cut wowf_adv_lever.mp4, 0.75x + 0.3 s hold). Punch: adventure 112.75–114.30 s, red-robed character lying eyes closed on a stone floor, dwarf kneeling over them (pre-cut wowf_adv_au_sol.mp4, cropped/zoomed, 0.5x + 0.5 s hold).
+const fWowReprise: MemeFrameProps = {
+  setupLines: ["Lundi 7h, la reprise :", "tout le monde repart", "plein d'énergie"],
+  setupShot: { src: "wowf_adv_lever.mp4", from: 0 },
+  punchAt: 100, punchShot: { src: "wowf_adv_au_sol.mp4", from: 0 },
+  punchLines: ["Moi à 7h01 :", "déjà K.O."], punchColor: "#FFC400",
+  music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "record-scratch",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -803,6 +812,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameWowSerment" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowSerment} />
       <Composition id="FrameGtaNewMe" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaNewMe} />
       <Composition id="FrameWowVacances" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowVacances} />
+      <Composition id="FrameWowReprise" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowReprise} />
     </>
   );
 };
