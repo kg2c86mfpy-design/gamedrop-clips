@@ -738,6 +738,24 @@ const fWowReprise: MemeFrameProps = {
   music: "epic_heroic_adventure.mp3", punchMusic: "comedy_lurking_sloth.mp3", endSfx: "record-scratch",
 };
 
+// 2 Jan 2027 — GTA 6 tier list #9 for Tue 5 Jan (la reprise). Shot first: bg = pre-cut gta6_t2_route.mp4 (Trailer 2 34.70–38.10 s,
+// driving POV on a sunny highway, hands on the wheel, pickup ahead, plane overhead), played at 0.48x so it covers the 7 s.
+const gtaTrajet: TierListProps = {
+  title: ["Aller au taf", "le jour de la reprise"],
+  subtitle: "Tier list GTA 6 #9",
+  tiers: [
+    { label: "S", color: "#E63946", items: ["Poser un RTT (et jouer)"] },
+    { label: "A", color: "#F48C06", items: ["En jet ski par la mer"] },
+    { label: "B", color: "#F0C828", items: ["En moto sur le métro aérien"] },
+    { label: "C", color: "#50AA5A", items: ["Dans les bouchons"] },
+  ],
+  cta: "Et toi, tu vas au taf comment ?",
+  source: "Source : mon 3e café de la matinée",
+  bg: "gta6_t2_route.mp4", bgFrom: 0, bgRate: 0.48,
+  reveal: [26, 54, 82, 125],
+  music: "urban_funky_energy_loop.mp3",
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
@@ -813,6 +831,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="FrameGtaNewMe" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fGtaNewMe} />
       <Composition id="FrameWowVacances" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowVacances} />
       <Composition id="FrameWowReprise" component={MemeFrame} durationInFrames={180} fps={30} width={1080} height={1920} defaultProps={fWowReprise} />
+      <Composition id="TierGtaTrajet" component={TierList} durationInFrames={210} fps={30} width={1080} height={1920} defaultProps={gtaTrajet} />
     </>
   );
 };
